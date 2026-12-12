@@ -1,0 +1,15 @@
+name: scvi-gpu
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.12
+  - pytorch
+  - pytorch-cuda=12.4
+  - torchaudio
+  - torchvision
+  - jax
+  - jaxlib
+  - ipykernel
+prefix: /projects/b1038/Pulmonary/lcusick/.conda/scvi-gpu
