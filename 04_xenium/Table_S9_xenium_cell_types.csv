@@ -1,0 +1,194 @@
+,Level 1,Level 2,Level 3,Level 4,Level 4 - original,Marker genes,Original drafts and comments,New comments,clusters
+0,Stromal,Alveolar fibroblasts,Alveolar fibroblasts,Alveolar fibroblasts,Alveolar fibroblasts,"PDGFRA, FGFR4, SVEP1, WNT2",0 - alveolar fibroblasts CDH11,,0
+1,Endothelial,Endothelial cell general capillary,Endothelial cell general capillary,Endothelial cell general capillary,Endothelial cell general capillary,"TMEM100, CA4","1 - endothelial cells general capillary TMEM100, CA4",,1
+2,Stromal,Pericytes,Vascular adventitial fibroblast-like cells,"Vascular adventitial fibroblast-like cells, STEAP4+","Pericytes (lipofibroblasts), STEAP4+","PDGFRB, STEAP4, APOLD1","2.0 - pericytes, PDGFRB+LAMC3-CD36+STEAP4+CCL2-",,2.0
+3,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.1 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge), (""segmentation doublets"" with endothelial, this is how they got CD36 and WVF)",,2.1
+4,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.2 - pericytes, PDGFRB+LAMC3+CD36-STEAP4-",,2.2
+5,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.3 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge), (""segmentation doublets"" with AT1, this is how they got AGER)",,2.3
+6,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.4 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge)",,2.4
+7,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.5 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge)",,2.5
+8,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.6 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge)",,2.6
+9,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.7 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge)",,2.7
+10,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.8 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge)",,2.8
+11,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.9 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge), (""segmentation doublets"" with AT1, this is how they got AGER)",,2.9
+12,Stromal,Pericytes,Vascular adventitial fibroblast-like cells,"Vascular adventitial fibroblast-like cells, STEAP4+CCL2+CCL19+","Pericytes (lipofibroblasts), STEAP4+CCL2+CCL19+","PDGFRB, STEAP4, APOLD1, CCL2, CCL19","2.10 - pericytes, PDGFRB+LAMC3-CD36+STEAP4+CCL2+",,2.10
+13,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.11 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge), (""segmentation doublets"" with plasma cells, this is how they got JCHAIN)",,2.11
+14,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.12 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge), (""segmentation doublets"" with 13.5 and 27, this is how they got IGFBP3),",,2.12
+15,Stromal,Pericytes,Pericytes,Pericytes,Pericytes,"PDGFRB, CSPG4, HIGD1B, LAMC3","2.13 - pericytes, PDGFRB+LAMC3+CD36+STEAP4-, (merge), (""segmentation doublets"" with macrophages, this is how they got CD163),",,2.13
+16,Endothelial,Endothelial cell venous,Endothelial cell venous,Endothelial cell venous systemic,Endothelial cell venous systemic,"VWF, PLVAP","3 - endothelial cells venous systemic PLVAP, recluster to resolve SPP1+ cells",needs reclustering to resolve SPP1+ cells,3
+17,Epithelial,Alveolar epithelial,Alveolar epithelial type 1,Alveolar epithelial type 1,Alveolar epithelial type 1,"AGER, SEMA3B",4 - AT1 cells AGER,,4
+18,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.0 - CD4 T cells, (merge), (possibly TEM, GZMA+CCR7+)",,5.0
+19,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.1 - CD4 T cells, (merge), (possibly naive)",,5.1
+20,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.2 - CD4 T cells, (merge), (possibly TEM, GZMA+CCR7+)",,5.2
+21,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.3 - CD4 T cells, (merge), (possibly TEM, GZMA+CCR7+)",,5.3
+22,Immune,T cells,Tregs,Tregs,Tregs,"FOXP3, CTLA4","5.4 - Tregs, FOXP3+CTLA4+",,5.4
+23,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.5 - CD4 T cells, (merge), (""segmentation doublets"" with plasma cells, this is how they got JCHAIN)",,5.5
+24,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.6 - CD4 T cells, (merge)",,5.6
+25,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.7 - CD4 T cells, (merge), (""segmentation doublets"" with AT1 cells, this is how they got AGER)",,5.7
+26,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.8 - CD4 T cells, (merge)",,5.8
+27,Immune,T cells,CD4 T cells,"CD4 T cells, TEM, GZMA+","CD4 T cells, TEM, GZMA+","CD3E, CD3D, CD4, GZMA, CCL4","5.9 - CD4 T cells TEM, GZMA+CCL4+,",,5.9
+28,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.10 - CD4 T cells, (merge), (possibly naive)",,5.10
+29,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.11 - CD4 T cells, (merge), (possibly TEM, GZMA+CCR7+)",,5.11
+30,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.12 - CD4 T cells, (merge), (""segmentation doublets"" with mast cells cells, this is how they got KIT and IL1RL1)",,5.12
+31,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.13 - CD4 T cells, (merge), (""segmentation doublets"" with lymphatics, this is how they got MMRN1)",,5.13
+32,Immune,T cells,CD4 T cells,CD4 T cells,CD4 T cells,"CD3E, CD3D, CD4, CCR7","5.14 - CD4 T cells, (merge), (""segmentation doublets"" with cluster 12)",,5.14
+33,Epithelial,Alveolar epithelial,Alveolar epithelial type 2,Alveolar epithelial type 2,Alveolar epithelial type 2,"SFTPD, PLA2G4F",6 - AT2 SFTPD,,6
+34,Epithelial,Airway epithelial,"Airway epithelial, basal","Airway epithelial, basal","Airway epithelial, basal","KRT15, TP63","7.0 - Airway epithelial, basal cells, TP63+",,7.0
+35,Epithelial,Airway epithelial,"Airway epithelial, suprabasal","Airway epithelial, suprabasal, CXCL8+","Airway epithelial, suprabasal, CXCL8+","CXCL8, KLK11","7.1 - Airway epithelial, early secretory cells, CXCL8+",,7.1
+36,Epithelial,Airway epithelial,"Airway epithelial, suprabasal","Airway epithelial, suprabasal","Airway epithelial, suprabasal",KLK11,"7.2 - Airway epithelial, early secretory cells, (merge)",,7.2
+37,Epithelial,Airway epithelial,"Airway epithelial, suprabasal","Airway epithelial, suprabasal","Airway epithelial, suprabasal",KLK11,"7.3 - Airway epithelial, early secretory cells, (merge)",,7.3
+38,Epithelial,Airway epithelial,"Airway epithelial, club","Airway epithelial, club","Airway epithelial, club","MUC5B, CYP2F1","7.4 - Airway epithelial, club cells, MUC5B+, (merge)",,7.4
+39,Epithelial,Airway epithelial,"Airway epithelial, club","Airway epithelial, club","Airway epithelial, club","MUC5B, CYP2F1","7.5 - Airway epithelial, club cells, MUC5B+, (merge)",,7.5
+40,Epithelial,Airway epithelial,"Airway epithelial, club","Airway epithelial, club","Airway epithelial, club","MUC5B, CYP2F1","7.6 - Airway epithelial, club cells, MUC5B+, (merge)",,7.6
+41,Epithelial,Airway epithelial,"Airway epithelial, club","Airway epithelial, club","Airway epithelial, club","MUC5B, CYP2F1","7.7 - Airway epithelial, club cells, MUC5B+, (merge)",,7.7
+42,Epithelial,Airway epithelial,"Airway epithelial, basal","Airway epithelial, basal","Airway epithelial, basal","KRT15, TP63","7.8 - Airway epithelial, basal cells, TP63+",,7.8
+43,Epithelial,Airway epithelial,"Airway epithelial, basal","Airway epithelial, basal","Airway epithelial, basal","KRT15, TP63","7.9 - Airway epithelial, basal cells, TP63+",,7.9
+44,Stromal,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle,"MYH11, DES","8 - smooth muscle MYH11, RERGL-",,8
+45,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2+","Interstitial macrophages, FOLR2+","FOLR2, GPR34, LILRB5, MERTK","9.0 - interstitial macrophages, immune niche-associated, FOLR2+LYVE1-, (merge)",,9.0
+46,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2+","Interstitial macrophages, FOLR2+","FOLR2, GPR34, LILRB5, MERTK","9.1 - interstitial macrophages, immune niche-associated, FOLR2+LYVE1-, (merge)",,9.1
+47,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2+","Interstitial macrophages, FOLR2+","FOLR2, GPR34, LILRB5, MERTK","9.2 - interstitial macrophages, immune niche-associated, FOLR2+LYVE1-, (merge)",,9.2
+48,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2+CCL3+","Interstitial macrophages, FOLR2+CCL3+","FOLR2, GPR34, LILRB5, MERTK, CCL3","9.3 - interstitial macrophages subpleural CCL3+CCL4+CXCL8+CCL2+, pleura-enriched, FOLR2+LYVE1-CCL3+",,9.3
+49,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2+CCL18+","Interstitial macrophages, FOLR2+CCL18+","FOLR2, GPR34, LILRB5, MERTK, CCL18","9.4 - interstitial macrophages CCL18+, immune niche-associated, parenchyma-associated, FOLR2+LYVE1-CCL18+",,9.4
+50,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, perivascular, FOLR2+LYVE1+","Interstitial macrophages, perivascular, FOLR2+LYVE1+","FOLR2, GPR34, LILRB5, MERTK, LYVE1","9.5 - interstitial macrophages perivascular LYVE1+, vascular niche-associated, FOLR2+ITGAX-LYVE1+, (merge)",,9.5
+51,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2low","Interstitial macrophages, FOLR2low",ITGAX,"9.6 - interstitial macrophages, immune niche-associated, ITGAX+FOLR2-LYVE1-, (merge)",,9.6
+52,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2+CCL2+","Interstitial macrophages, FOLR2+CCL2+","FOLR2, GPR34, LILRB5, MERTK, CCL2","9.7 - interstitial macrophages CCL2+, immune niche-associated, FOLR2+LYVE1-CCL2+, (possibly ""segmentation doublets"" with CCL2+CDH11+ subpleural fibroblasts)",,9.7
+53,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2+","Interstitial macrophages, FOLR2+","FOLR2, GPR34, LILRB5, MERTK, LYVE1","9.8 - interstitial macrophages perivascular LYVE1+, vascular niche-associated, FOLR2+ITGAX-LYVE1+, (merge), (""segmentation doublets"" with APOD+ pericytes and fibroblasts)",TRUE,9.8
+54,Immune,Low quality,Low quality,"Macrophages, CCL18+, low TPC","Macrophages, CCL18+, low TPC",CCL18,"9.9 - macrophages, MARCO-FOLR2-CCL18+ITGAX+, (interesting cluster, definitely epithelium and airspace associated in SSc-ILD, interstitium associated in the donor, but almost no MARCO)",,9.9
+55,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2+CXCL8+","Interstitial macrophages, FOLR2+CXCL8+","FOLR2, GPR34, LILRB5, MERTK, CXCL8","9.10 - interstitial macrophages, immune niche-associated, FOLR2+LYVE1-CXCL8+,",,9.10
+56,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2low","Interstitial macrophages, FOLR2low",ITGAX,"9.11 - interstitial macrophages, immune niche-associated, ITGAX+FOLR2-LYVE1-, (merge)",,9.11
+57,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2+","Interstitial macrophages, FOLR2+","FOLR2, GPR34, LILRB5, MERTK","9.12 - interstitial macrophages, immune niche-associated, FOLR2+LYVE1-, (merge), (""segmentation doublets"" with smooth muscle, this is how they got MYH11)",TRUE,9.12
+58,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2+","Interstitial macrophages, FOLR2+","FOLR2, GPR34, LILRB5, MERTK","9.13 - interstitial macrophages, immune niche-associated, FOLR2+LYVE1-, (merge), (""segmentation doublets"" with epithelial cells, SFTPD)",TRUE,9.13
+59,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, FOLR2lowCXCL10+","Interstitial macrophages, FOLR2lowCXCL10+","ITGAX, CXCL9, CXCL10, CCR2","9.14 - interstitial macrophages, immune niche-associated, CD163+CXCL9+CXCL10+LYVE1-","Interesting cluster: SSc only, the only IM cluster that has noticeable CCR2 expression - suggesting recent differentiation from monocytes",9.14
+60,Epithelial,Alveolar epithelial,Alveolar epithelial type 2,Alveolar epithelial type 2,Alveolar epithelial type 2,"SFTPD, PLA2G4F",10 - AT2 SFTPD,,10
+62,Immune,"gdT cells, NK cells","gdT cells, NK cells",gdT cells; NK cells,gdT cells; NK cells,"FCGR3A, KLRD1, FGFBP2, TRDC, NKG7","11.3 - gdT cells, TRDC+",,11.3
+63,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.8 - CD8 T cells, merge with the rest, (""segmentation doublets"" with plasma cells, JCHAIN)",,11.8
+65,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.5, 12.8 - mesothelial cells, PLA2G2A+, (""segmentation doublets"" with smooth muscle cells)",,12.5
+65,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.5, 12.8 - mesothelial cells, PLA2G2A+, (""segmentation doublets"" with smooth muscle cells)",,12.8
+66,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.7 - mesothelial cells, MEDAG+PLA2G2A+UPK1B+",,12.7
+68,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,Peribronchial fibroblasts,"LTBP2, THBS2","13.3 - myofibroblasts LTBP2+CTHRC1+, (""segmentation doublets"" with AGER+ AT1 cells)",,13.3
+69,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,Peribronchial fibroblasts,"LTBP2, THBS2",13.4 - myofibroblasts LTBP2+CTHRC1-AREG+,"""segmentation doublets"" with epithelial cells",13.4
+70,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,"Peribronchial fibroblasts, IGFBP3+","IGFBP3, CTHRC1","13.5 - myofibroblasts LTBP2+CTHRC1+IGFBP3+, (merge)",,13.5
+71,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,Peribronchial fibroblasts,"LTBP2, THBS2","13.6 - myofibroblasts LTBP2+CTHRC1+, (merge)",,13.6
+72,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,Peribronchial fibroblasts,"LTBP2, THBS2","13.7 - myofibroblasts LTBP2+CTHRC1+, (merge)",,13.7
+73,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,"Peribronchial fibroblasts, IGFBP3+","IGFBP3, CTHRC1","13.9 - myofibroblasts LTBP2+CTHRC1+IGFBP3+, (merge)",,13.9
+74,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,Peribronchial fibroblasts,"LTBP2, THBS2","13.10 - myofibroblasts LTBP2+CTHRC1+, (merge)",,13.10
+75,Immune,Monocytes,Monocytes,Monocytes,Monocytes,"FCN1, CCR2","14.0 - classical monocytes CD163+FCN1+CCR2+, (merge)",,14.0
+76,Immune,Monocytes,Monocytes,Monocytes,Monocytes,"FCN1, CCR2","14.1 - classical monocytes CD163+FCN1+CCR2+, (merge)",,14.1
+77,Immune,Monocytes,Monocytes,Monocytes,Monocytes,"FCN1, CCR2","14.2 - classical monocytes CD163+FCN1+CCR2+, (merge)",,14.2
+78,Immune,Monocytes,Monocytes,Monocytes,Monocytes,"FCN1, CCR2","14.3 - classical monocytes CD163+FCN1+CCR2+, (merge)",,14.3
+79,Immune,Dendritic cells,Dendritic cells,Dendritic cells type 2,Dendritic cells type 2,"FCER1A, CD1C",14.4 - DC2 CD1C+,,14.4
+80,Immune,Monocytes,Monocytes,Monocytes,Monocytes,"FCN1, CCR2","14.5 - classical monocytes CD163+FCN1+CCR2+, (merge)",,14.5
+81,Immune,Dendritic cells,Dendritic cells,Dendritic cells type 2,Dendritic cells type 2,"FCER1A, CD1C",14.6 - DC2 CD1C+,,14.6
+82,Immune,Dendritic cells,Dendritic cells,Dendritic cells type 2,Dendritic cells type 2,"FCER1A, CD1C",14.7 - DC2 CD1C+,,14.7
+83,Immune,Dendritic cells,Dendritic cells,Dendritic cells type 1; Dendritic cells type 2,Dendritic cells type 1; Dendritic cells type 2,"CLEC9A, XCR1, FCER1A, CD1C","14.8 - DC2 CD1C+ and DC1 CLEC9A+,",recluster to resolve DC1 and DC2,14.8
+84,Immune,Dendritic cells,Dendritic cells,Dendritic cells type 1; Dendritic cells type 2,Dendritic cells type 1; Dendritic cells type 2,"CLEC9A, XCR1, FCER1A, CD1C","14.9 - DC2 CD1C+ and DC1 CLEC9A+,",recluster to resolve DC1 and DC2,14.9
+85,Immune,Monocytes,Monocytes,Monocytes,Monocytes,"FCN1, CCR2","14.10 - classical monocytes CD163+FCN1+CCR2+, (merge)",,14.10
+86,Immune,Alveolar macrophages,Resident alveolar macrophages,Resident alveolar macrophages,Resident alveolar macrophages,"MARCO, PCOLCE2, MME","15 - resident alveolar macrophages, MCEMP1, PCOLCE2,",,15
+87,Endothelial,Endothelial cell venous,Endothelial cell venous,Endothelial cell venous pulmonary,Endothelial cell venous pulmonary,ACKR1,"16.0 - endothelial cells vein ACRK1+, (merge)",,16.0
+88,Endothelial,Endothelial cell venous,Endothelial cell venous,"Endothelial cell venous pulmonary, MMRN1+","Endothelial cell venous pulmonary, MMRN1+","ACKR1, MMRN1","16.1 - endothelial cells vein ACRK1+, (merge)",,16.1
+89,Endothelial,Endothelial cell venous,Endothelial cell venous,"Endothelial cell venous pulmonary, MMRN1+","Endothelial cell venous pulmonary, MMRN1+","ACKR1, MMRN1","16.2 - endothelial cells vein ACRK1+MMRN1+, (merge)",,16.2
+90,Endothelial,Endothelial cell venous,Endothelial cell venous,"Endothelial cell venous pleural, SELE1+","Endothelial cell venous pleural, SELE1+","ACKR1, SELE","16.3 - endothelial cells vein ACRK1+SELE+, (merge)",,16.3
+91,Endothelial,Endothelial cell venous,Endothelial cell venous,"Endothelial cell venous pulmonary, MMRN1+","Endothelial cell venous pulmonary, MMRN1+","ACKR1, MMRN1","16.4 - endothelial cells vein ACRK1+, (merge)",,16.4
+92,Endothelial,Endothelial cell venous,Endothelial cell venous,Endothelial cell venous pulmonary,Endothelial cell venous pulmonary,ACKR1,"16.5 - endothelial cells vein ACRK1+, (merge)",,16.5
+93,Endothelial,Endothelial cell venous,Endothelial cell venous,"Endothelial cell venous pulmonary, MMRN1+","Endothelial cell venous pulmonary, MMRN1+","ACKR1, MMRN1","16.6 - endothelial cells vein ACRK1+MMRN1+, (merge)",,16.6
+94,Endothelial,Endothelial cell venous,Endothelial cell venous,"Endothelial cell venous pulmonary, MMRN1+","Endothelial cell venous pulmonary, MMRN1+","ACKR1, MMRN1","16.7 - endothelial cells vein ACRK1+, (merge)",,16.7
+95,Endothelial,Endothelial cell venous,Endothelial cell venous,"Endothelial cell venous pulmonary, MMRN1+","Endothelial cell venous pulmonary, MMRN1+","ACKR1, MMRN1","16.8 - endothelial cells vein ACRK1+MMRN1+, (merge)","""segmentation doublets"" with MYH11",16.8
+96,Endothelial,Endothelial cell venous,Endothelial cell venous,"Endothelial cell venous, SPP1+","Endothelial cell venous, SPP1+","ACKR1, MMRN1, PLVAP, SPP1",16.9 - endothelial cells vein ACRK1+MMRN1+SPP1,,16.9
+97,Endothelial,Endothelial cell venous,Endothelial cell venous,"Endothelial cell venous pulmonary, MMRN1+","Endothelial cell venous pulmonary, MMRN1+","ACKR1, MMRN1","16.10 - endothelial cells vein ACRK1+, (merge)",,16.10
+98,Endothelial,Endothelial cell venous,Endothelial cell venous,Endothelial cell venous pulmonary,Endothelial cell venous pulmonary,ACKR1,"16.11 - endothelial cells vein ACRK1+, (merge)",,16.11
+99,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, CCL2+","Subpleural fibroblasts, CCL2+",CCL2,17 - subpleural fibroblasts CCL2,,17
+101,Low quality,Low quality,Low quality,Low quality,Low quality,,"19 - low quality, low counts, mix of AT1, AT2, T cells, keep in the dataset, do not remove",,19
+102,Immune,Mast cells,Mast cells,Mast cells,Mast cells,"MS4A2, SLC18A2",20 - mast cells MS4A2,,20
+103,Epithelial,"Airway epithelial, ciliated","Airway epithelial, ciliated","Airway epithelial, ciliated","Airway epithelial, ciliated","SPAG17, CCDC78, FOXJ1",21 - ciliated epithelial cells FOXJ1,,21
+104,Endothelial,Endothelial cell capillary aerocyte,Endothelial cell capillary aerocyte,"Endothelial cell capillary aerocyte, IL1RL1+","Endothelial cell capillary aerocyte, IL1RL1+",IL1RL1,"22 - endothelial cells capillary aerocyte IL1RL1, (merge)",,22
+105,Stromal,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle,"DES, MYH11, CNN1","23 - smooth muscle MYH11, RERGL+ (let's keep it as pericytes RERGL+, they were annotated as contractile in other tissues)",,23
+106,Immune,Neutrophils,Neutrophils,Neutrophils,Neutrophils,CSF3R,24 - neutrophils CSF3R+,,24
+107,Segmentation doublets,Segmentation doublets,Segmentation doublets,Segmentation doublets,Segmentation doublets,,"25 - ""segmentation doublets"" plasma cells and fibroblasts",,25
+108,Endothelial,Endothelial cell lymphatics,Endothelial cell lymphatics,Endothelial cell lymphatics,Endothelial cell lymphatics,"PROX1, LYVE1",26 - lymphatics PROX1,,26
+109,Endothelial,Endothelial cell arterial,Endothelial cell arterial,"Endothelial cell arterial, IGFBP3+","Endothelial cell arterial, IGFBP3+","GJA5, IGFBP3",27 - endothelial cells arterial GJA5 IGFBP,,27
+110,Epithelial,Alveolar epithelial,Alveolar epithelial type 2,"Alveolar epithelial type 2, CXCL8+","Alveolar epithelial type 2, CXCL8+","SFTPD, PLA2G4F, CXCL8",28.1 - AT2 SFTPD+CXCL8+,,28.1
+111,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+","Mesothelium, CXCL8+","WT1, RARRES1, MFAP5, CXCL8","28.2 - mesothelial cells, MEDAG+PLA2G2A-CXCL8+, (SSc-ILD-specific, more specific to the outer layer of pleura)",,28.2
+112,Immune,Monocytes,Monocytes,"Classical monocytes, CXCL8+","Classical monocytes, CXCL8+","CXCL8, CCR2",28.3 - classical monocytes CD163+FCN1+CCR2+CXCL8+,,28.3
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.0
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.4
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.5
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.6
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.8
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.9
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.10
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.11
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.12
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.13
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.14
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.15
+113,Immune,Neutrophils,Neutrophils,"Neutrophils, CXCL8+","Neutrophils, CXCL8+",CXCL8,"28.0, 28.4, 28.5, 28.6, 28.8, 28.9, 28.10, 28.11, 28.12, 28.13, 28.14, 28.15, 28.16 - neutrophils CSF3R+CXCL8+",,28.16
+114,Endothelial,Endothelial cell venous,Endothelial cell venous,Endothelial cell venous systemic,Endothelial cell venous systemic,"VWF, PLVAP, CXCL8","28.7 - endothelial, CXCL8+",,28.7
+115,Immune,Alveolar macrophages,Monocyte-derived alveolar macrophages,Monocyte-derived alveolar macrophages,Monocyte-derived alveolar macrophages,"SPP1, CHIT1, MERTK","29 - monocyte-derived alveolar macrophages, SPP1+",,29
+116,Endothelial,Endothelial cell capillary aerocyte,Endothelial cell capillary aerocyte,"Endothelial cell capillary aerocyte, IL1RL1+","Endothelial cell capillary aerocyte, IL1RL1+",IL1RL1,"30 - endothelial cells capillary aerocyte IL1RL1, (merge)",,30
+117,Immune,B cells,B cells,B cells,B cells,"MS4A1, CXCR5",31 - B cells MS4A1,,31
+118,Low quality,Proliferating cells,Proliferating cells,Proliferating cells,Proliferating cells,,32.0 - ,,32.0
+119,Epithelial,Airway epithelial,"Airway epithelial, basal","Airway epithelial, basal, proliferating","Airway epithelial, basal, proliferating","MKI67, TOP2A","32.1 - Airway epithelial, basal cells, TP63+, proliferating",,32.1
+120,Immune,Interstitial macrophages,Interstitial macrophages,"Interstitial macrophages, proliferating","Interstitial macrophages, proliferating","MKI67, TOP2A","32.2 - interstitial macrophages, proliferating",,32.2
+121,Epithelial,Alveolar epithelial,Alveolar epithelial type 2,"Alveolar epithelial type 2, proliferating","Alveolar epithelial type 2, proliferating","MKI67, TOP2A","32.3 - AT2 SFTPD+, proliferating",,32.3
+122,Epithelial,Alveolar epithelial,Alveolar epithelial type 2,"Alveolar epithelial type 2, proliferating","Alveolar epithelial type 2, proliferating","MKI67, TOP2A","32.4 - AT2 SFTPD+, proliferating",,32.4
+123,Endothelial,Endothelial cells,Endothelial cells,"Endothelial cells, proliferating","Endothelial cells, proliferating","MKI67, TOP2A","32.5 - endothelial cells, proliferating",,32.5
+124,Immune,T cells,T cells,"T cells, proliferating","T cells, proliferating","MKI67, TOP2A","32.6 - T cells, proliferating",,32.6
+125,Stromal,"Pericytes, adventitial fibroblasts","Pericytes, adventitial fibroblasts","Pericytes, adventitial fibroblasts, proliferating","Pericytes and peribronchial fibroblasts, proliferating","MKI67, TOP2A","32.7 - pericytes, proliferating",mixed cluster - proliferating pericytes and myofibroblasts,32.7
+126,Low quality,Low quality,Low quality,Low quality,Low quality,,32.8 - ,,32.8
+127,Epithelial,Alveolar epithelial,Alveolar epithelial type 2,"Alveolar epithelial type 2, proliferating","Alveolar epithelial type 2, proliferating",,"32.9 - AT2 SFTPD+, proliferating",,32.9
+128,Immune,T cells,"T cells, CXCL13+","T cells, CXCL13+","T cells, CXCL13+",CXCL13,"33.0, 33.8 - ",,33.0
+128,Immune,T cells,"T cells, CXCL13+","T cells, CXCL13+","T cells, CXCL13+",CXCL13,"33.0, 33.8 - ",,33.8
+129,Immune,T cells,CD4 T cells,"CD4 T cells, CXCL13+","CD4 T cells, CXCL13+",CXCL13,"33.1 - CD4 T cells, CXCL13",,33.1
+131,Epithelial,Alveolar epithelial,Alveolar epithelial type 2,Alveolar epithelial type 2,Alveolar epithelial type 2,,34 - AT2 cells SFTPD,,34
+132,Immune,Neutrophils,Neutrophils,"Neutrophils, LTF+","Neutrophils, LTF+",LTF,"35 - ""segmentation doublets"" secretory cells and alveolar macrophages",AZU1+ neutrophils,35
+133,Segmentation doublets,Segmentation doublets,Segmentation doublets,Segmentation doublets,Segmentation doublets,,"36 - ??? ""segmentation doublets""? lipofibroblasts (but FASN expression is strange)?",,36
+134,Immune,Plasmacytoid dendritic cells,Plasmacytoid dendritic cells,Plasmacytoid dendritic cells,Plasmacytoid dendritic cells,CLEC4C,37 - pDC CLEC4C,,37
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.0
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.1
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.2
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.4
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.5
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.6
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.7
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.9
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.10
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.11
+61,Immune,T cells,CD8 T cells,CD8 T cells,CD8 T cells,"CD3E, CD3D, CD8A, CD8B","11.0 - 11.12 - CD8 T cells, (merge, expect for 11.3)",,11.12
+64,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.0 - 12.12 - mesothelial cells, PLA2G2A+, (merge all subclusters, below are notes on individual subclusers)",cluster 12 is divided between niche 1 (outer pleura) and 2 (inner pleura),12.0
+64,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.0 - 12.12 - mesothelial cells, PLA2G2A+, (merge all subclusters, below are notes on individual subclusers)",cluster 12 is divided between niche 1 (outer pleura) and 2 (inner pleura),12.1
+64,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.0 - 12.12 - mesothelial cells, PLA2G2A+, (merge all subclusters, below are notes on individual subclusers)",cluster 12 is divided between niche 1 (outer pleura) and 2 (inner pleura),12.2
+64,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.0 - 12.12 - mesothelial cells, PLA2G2A+, (merge all subclusters, below are notes on individual subclusers)",cluster 12 is divided between niche 1 (outer pleura) and 2 (inner pleura),12.3
+64,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.0 - 12.12 - mesothelial cells, PLA2G2A+, (merge all subclusters, below are notes on individual subclusers)",cluster 12 is divided between niche 1 (outer pleura) and 2 (inner pleura),12.4
+64,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.0 - 12.12 - mesothelial cells, PLA2G2A+, (merge all subclusters, below are notes on individual subclusers)",cluster 12 is divided between niche 1 (outer pleura) and 2 (inner pleura),12.6
+64,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.0 - 12.12 - mesothelial cells, PLA2G2A+, (merge all subclusters, below are notes on individual subclusers)",cluster 12 is divided between niche 1 (outer pleura) and 2 (inner pleura),12.9
+64,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.0 - 12.12 - mesothelial cells, PLA2G2A+, (merge all subclusters, below are notes on individual subclusers)",cluster 12 is divided between niche 1 (outer pleura) and 2 (inner pleura),12.10
+64,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.0 - 12.12 - mesothelial cells, PLA2G2A+, (merge all subclusters, below are notes on individual subclusers)",cluster 12 is divided between niche 1 (outer pleura) and 2 (inner pleura),12.11
+64,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,"Adventitial fibroblasts, PLA2G2A+",Mesothelium,"WT1, RARRES1, MFAP5","12.0 - 12.12 - mesothelial cells, PLA2G2A+, (merge all subclusters, below are notes on individual subclusers)",cluster 12 is divided between niche 1 (outer pleura) and 2 (inner pleura),12.12
+67,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,Peribronchial fibroblasts,"LTBP2, THBS2","13.0 - 13.10 - myofibroblasts LTBP2+CTHRC1+, (merge)",,13.0
+67,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,Peribronchial fibroblasts,"LTBP2, THBS2","13.0 - 13.10 - myofibroblasts LTBP2+CTHRC1+, (merge)",,13.1
+67,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,Peribronchial fibroblasts,"LTBP2, THBS2","13.0 - 13.10 - myofibroblasts LTBP2+CTHRC1+, (merge)",,13.2
+67,Stromal,Adventitial fibroblasts,Adventitial fibroblasts,Adventitial fibroblasts,Peribronchial fibroblasts,"LTBP2, THBS2","13.0 - 13.10 - myofibroblasts LTBP2+CTHRC1+, (merge)",,13.8
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.0
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.1
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.2
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.3
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.4
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.5
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.6
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.7
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.8
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.9
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.10
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.11
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.12
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.13
+100,Immune,Plasma cells,Plasma cells,Plasma cells,Plasma cells,"POU2AF1, MZB1",18.0 - 18.14 - recluster to resolve plasma cells MZB1+ and ASCL1+ neuroendocrine cells,"no neuroendocrine cells, merge all into plasma cells",18.14
+130,Immune,B cells,"B cells, CXCL13+","B cells, CXCL13+","B cells, CXCL13+",CXCL13,33.0 - 33.11 - ,,33.2
+130,Immune,B cells,"B cells, CXCL13+","B cells, CXCL13+","B cells, CXCL13+",CXCL13,33.0 - 33.11 - ,,33.3
+130,Immune,B cells,"B cells, CXCL13+","B cells, CXCL13+","B cells, CXCL13+",CXCL13,33.0 - 33.11 - ,,33.4
+130,Immune,B cells,"B cells, CXCL13+","B cells, CXCL13+","B cells, CXCL13+",CXCL13,33.0 - 33.11 - ,,33.5
+130,Immune,B cells,"B cells, CXCL13+","B cells, CXCL13+","B cells, CXCL13+",CXCL13,33.0 - 33.11 - ,,33.6
+130,Immune,B cells,"B cells, CXCL13+","B cells, CXCL13+","B cells, CXCL13+",CXCL13,33.0 - 33.11 - ,,33.7
+130,Immune,B cells,"B cells, CXCL13+","B cells, CXCL13+","B cells, CXCL13+",CXCL13,33.0 - 33.11 - ,,33.9
+130,Immune,B cells,"B cells, CXCL13+","B cells, CXCL13+","B cells, CXCL13+",CXCL13,33.0 - 33.11 - ,,33.10
+130,Immune,B cells,"B cells, CXCL13+","B cells, CXCL13+","B cells, CXCL13+",CXCL13,33.0 - 33.11 - ,,33.11
