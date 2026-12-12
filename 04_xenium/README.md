@@ -149,7 +149,7 @@ Figures S5A, S6C and 7D are images and are not produced by this code.
   scvi-tools 0.20.3, squidpy 1.4.1, scanpy 1.10.0, anndata 0.10.6, torch 1.12.1,
   pytorch-lightning 1.9.5, jax/jaxlib 0.4.25, numpy 1.23.4, pandas 2.2.1, scipy 1.12.0,
   scikit-learn 1.4.1.post1.
-- **Steps 04, 05, 07–11**: Python 3.9.12, `scvi_requirements.txt` at the root of the repository.
+- **Steps 04, 05, 07–11**: Python 3.9.12, `scvi_requirements.txt` in this directory
 
 ## Notes
 
