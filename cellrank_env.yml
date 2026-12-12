@@ -1,0 +1,13 @@
+name: cellrank
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - cellrank
+  - petsc4py
+  - slepc4py
+  - cuda-cudart
+  - cuda-version=12
+  - ipykernel
+prefix: /projects/b1038/Pulmonary/lcusick/.conda/cellrank
