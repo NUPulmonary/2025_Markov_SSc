@@ -11,6 +11,6 @@ The code was run in a few different environments, each of which is defined here:
 - 03_trajectory: (`cellrank`), identifying MoAM -> TRAM trajectories using cellrank2
 - 04_xenium: (see folder's README for environment details), processing xenium data
 - 05_plots: (`rsc`) additional publication-ready plots
-- 06_reanalysis: Code available here https://github.com/luisa-cusick/ssc_external_dataset
+- 06_reanalysis: reanalysis of publicly available scRNA-seq data sets https://github.com/luisa-cusick/ssc_external_dataset
 
 Conda environments (`rsc`, `scvi`, `cellrank`) requirements are written to 2 files -- the environment.yml files include conda history (a record of explicitly installed pacakges) and requirements.txt files include version/buidl info (a record of each package installed in the environment including version and build info and the version of python). `clinical` is a pip environment and its frozen state is recorded in clinical_frozen.txt. We used python==3.12.4 for this pip environment. `renv` is defined in renv.lock.
