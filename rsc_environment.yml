@@ -1,0 +1,16 @@
+name: rapids_singlecell
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - cuda-version=12.8
+  - cudnn
+  - cusparselt
+  - cutensor
+  - jupyterlab
+  - pip
+  - python=3.13
+  - rapids=25.06
+  - statannotations
+prefix: /projects/b1038/Pulmonary/lcusick/.conda/rapids_singlecell
