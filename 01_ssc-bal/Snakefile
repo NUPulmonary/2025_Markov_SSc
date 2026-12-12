@@ -1,0 +1,84 @@
+import pandas as pd
+
+DATA_DIR = "/projects/b1038/Pulmonary/lcusick/projects/SSc-v2/35_reprocess/data"
+RAW_DIR = "/projects/b1038/Pulmonary/lcusick/sequencing/raw"
+SHEET_DIR = "sample_sheets"
+
+SAMPLES = pd.read_csv("all_samples.csv")
+
+rule all:
+    input:
+        expand(f"{DATA_DIR}/cellranger_yes_introns/{{sample}}", 
+               sample=[s for s in SAMPLES.Sample.unique()]),
+        expand(f"{DATA_DIR}/cellranger_no_introns/{{sample}}",
+               sample=[s for s in SAMPLES.Sample.unique()])
+
+rule demultiplex:
+    input:
+        lambda wildcards: f"{RAW_DIR}/{wildcards.run_id}",
+        lambda wildcards: f"{SHEET_DIR}/{wildcards.run_id}.csv"
+    output:
+        directory(f"{DATA_DIR}/{{run_id,\w+}}")
+    resources:
+        slurm_account="b1042",
+        slurm_partition="genomics",
+        cores=8,
+        runtime=1600,
+        mem_mb=40000,
+    shell:
+        """
+        module load bcl2fastq/2.20 \
+        && /projects/b1038/tools/cellranger-9.0.0/cellranger mkfastq \
+            --id={wildcards.run_id} \
+            --run={input[0]} \
+            --csv={input[1]} \
+            --output-dir={DATA_DIR}/{wildcards.run_id}
+        """
+
+rule cellranger_yes_introns:
+    input:
+        lambda x: [f"{DATA_DIR}/{r}" for r in SAMPLES.RunID[SAMPLES.Sample == x.sample].values],
+    output:
+        directory(f"{DATA_DIR}/cellranger_yes_introns/{{sample}}")
+    resources:
+        slurm_account="b1042",
+        slurm_partition="genomics",
+        cores=8,
+        runtime=2000,
+        mem_mb=100000
+    shell:
+        """
+         fastq_str=$(echo {input} | tr ' ' ',') \
+         && /projects/b1038/tools/cellranger-9.0.0/cellranger count \
+            --id={wildcards.sample} \
+            --transcriptome=/projects/b1038/tools/refdata-gex-GRCh38-2020-A \
+            --fastqs=$fastq_str \
+            --sample={wildcards.sample} \
+            --create-bam=true \
+            --include-introns true \
+            --output-dir={output}
+        """
+
+rule cellranger_no_introns:
+    input:
+        lambda x: [f"{DATA_DIR}/{r}" for r in SAMPLES.RunID[SAMPLES.Sample == x.sample].values]
+    output:
+        directory(f"{DATA_DIR}/cellranger_no_introns/{{sample}}")
+    resources:
+        slurm_account="b1042",
+        slurm_partition="genomics",
+        cores=8,
+        runtime=2000,
+        mem_mb=100000
+    shell:
+        """
+	fastq_str=$(echo {input} | tr ' ' ',') \
+        && /projects/b1038/tools/cellranger-9.0.0/cellranger count \
+            --id={wildcards.sample} \
+            --transcriptome=/projects/b1038/tools/refdata-gex-GRCh38-2020-A \
+            --fastqs=$fastq_str \
+            --sample={wildcards.sample} \
+            --create-bam=true \
+            --include-introns false \
+            --output-dir={output}
+        """
